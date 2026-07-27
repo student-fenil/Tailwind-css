@@ -1,0 +1,7 @@
+tailwindcss
+
+npm install -d tailwindcss@3.4.17 postcss autoprefixer
+
+npx tailwindcss init -p
+
+npx tailwindcss -i ./src/input.css -o ./dist/style.css
